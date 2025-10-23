@@ -1,0 +1,22 @@
+// data/mediaData.js
+const mediaData = [
+  {
+    id: 1,
+    title: "LiGHT featured in The Hindu",
+    description: "LiGHT’s initiative to improve rural education was covered in The Hindu newspaper.",
+    image: "https://example.com/thehindu.jpg",
+    date: "2025-03-14",
+    newspaper: "The Hindu",
+  },
+  {
+    id: 2,
+    title: "Youth Empowerment by LiGHT",
+    description: "A story about how LiGHT volunteers are helping students in villages.",
+    image: "https://example.com/timesofindia.jpg",
+    date: "2025-03-20",
+    newspaper: "Times of India",
+  },
+];
+
+module.exports = mediaData;
+
